@@ -1,17 +1,17 @@
 [
   {
-    "img": "/assets/img/icons/car.svg",   
-    "title": "Car Protection & Fitness",
-    "desc": "Regular oil changes are essential for keeping the asd engine lubricated reducing."
+    "img": "/assets/img/icons/car.svg",
+    "title": "Computerised diagnostics",
+    "desc": "Dealer-level scan tools read every module, so we fix the cause and not only the warning light."
   },
   {
-    "img": "/assets/img/icons/engine.svg",   
-    "title": "Expert Engine & Balancing",
-    "desc": "The old engine oil is drained and replaced with fresh oil, and the oil filter is also replaced."
+    "img": "/assets/img/icons/engine.svg",
+    "title": "Engine & transmission care",
+    "desc": "From oil service to a full overhaul, with the parts you choose: genuine, after-market or used."
   },
   {
-    "img": "/assets/img/icons/gear_icon_2.svg",   
-    "title": "Wing shield & glass Repair",
-    "desc": "The braking system is crucial for safety requiring car regular maintenance to ensure optimal"
-  }   
+    "img": "/assets/img/icons/gear_icon_2.svg",
+    "title": "Brakes you can trust",
+    "desc": "Pads, discs and fluid checked on every service, and replaced only when you approve the estimate."
+  }
 ]

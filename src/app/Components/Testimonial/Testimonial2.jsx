@@ -13,7 +13,7 @@ const Testimonial2 = () => {
     const [isActive, setIsActive] = useState('tab2');
 
     return (
-        <section className="cs_tabs cs_style_2 cs_bg_filed position-relative" data-background="/assets/img/testimonial_bg_2.jpg">
+        <section className="cs_tabs cs_style_2 cs_bg_filed position-relative" data-background="/assets/img/pioneer/page-banner.webp">
         <div className="cs_tabs_overlay cs_heading_bg position-absolute"></div>
         <div className="cs_height_120 cs_height_lg_80"></div>
         <div className="container">

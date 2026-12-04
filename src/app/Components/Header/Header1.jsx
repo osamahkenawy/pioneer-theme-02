@@ -3,6 +3,8 @@ import { useEffect, useState } from 'react';
 import Nav from './Nav';
 import Link from 'next/link';
 import Image from 'next/image';
+import HeaderBookingActions from '../Booking/HeaderBookingActions';
+import { SOCIAL } from '@/app/Data/site';
 export default function Header1({ variant }) {
   const [mobileToggle, setMobileToggle] = useState(false);
   const [isSticky, setIsSticky] = useState();
@@ -61,18 +63,11 @@ export default function Header1({ variant }) {
             <div className="cs_top_header_right">
             <div className="cs_header_social_links_wrap">
                 <div className="cs_header_social_links">
-                  <a href="#" className="cs_social_btn cs_center">
-                  <i className="bi bi-linkedin"></i>
-                  </a>
-                  <a href="#" className="cs_social_btn cs_center">
-                  <i className="bi bi-twitter"></i>
-                  </a>
-                  <a href="#" className="cs_social_btn cs_center">
-                  <i className="bi bi-youtube"></i>
-                  </a>
-                  <a href="#" className="cs_social_btn cs_center">
-                  <i className="bi bi-facebook"></i>
-                  </a>
+                  {SOCIAL.map((x) => (
+                    <a key={x.label} href={x.href} target="_blank" rel="noopener noreferrer" className="cs_social_btn cs_center" aria-label={x.label}>
+                      <i className={`bi ${x.icon}`}></i>
+                    </a>
+                  ))}
                 </div>
               </div>
             </div>
@@ -116,12 +111,7 @@ export default function Header1({ variant }) {
                 </div>
             </div>
             <div className="cs_main_header_right">
-            <div className="solutek-btn2">
-            <Link href="/contact" className="cs_btn cs_style_1">
-                <span>Get a Quote</span>
-                <i className="bi bi-arrow-right"></i>
-                </Link>             
-					  </div>
+              <HeaderBookingActions />
             </div>
           </div>
         </div>

@@ -1,26 +1,18 @@
 [
   {
-    "img": "/assets/img/hero_bg_2.jpg",
-    "title": "Precision Care for Every Car Fast Fixes Lasting Results",
-    "desc": "1920 × 900 | Repair times vary depending on the service. We provide an estimated time after our initial diagnostic check Specific details can be provided",
-    "btnName": "Read more",
-    "btnUrl": "/about",
+    "img": "/assets/img/pioneer/workshop-hall.jpg",
+    "title": "Complete Care for the Road Ahead",
+    "desc": "Car servicing and repairs for every make in Abu Dhabi, Dubai, Sharjah and Al Ain. Book online in a few minutes and approve the estimate before any work starts.",
+    "btnName": "Book a service",
+    "btnUrl": "/services",
     "number": "80077799"
   },
   {
-    "img": "/assets/img/hero_bg_3.jpg",
-    "title": "Precision Care for Every Car Fast Fixes Lasting Results",
-    "desc": "1920 × 900 | Repair times vary depending on the service. We provide an estimated time after our initial diagnostic check Specific details can be provided",
-    "btnName": "Read more",
-    "btnUrl": "/about",
-    "number": "80077799"
-  },
-  {
-    "img": "/assets/img/hero_bg_2.jpg",
-    "title": "Precision Care for Every Car Fast Fixes Lasting Results",
-    "desc": "1920 × 900 | Repair times vary depending on the service. We provide an estimated time after our initial diagnostic check Specific details can be provided",
-    "btnName": "Read more",
-    "btnUrl": "/about",
+    "img": "/assets/img/pioneer/workshop-floor.webp",
+    "title": "Pick Your Service, We Handle the Rest",
+    "desc": "Choose a package from the online service menu, pick a branch and a time, or ask us to collect your car from home or the office.",
+    "btnName": "See the service menu",
+    "btnUrl": "/services",
     "number": "80077799"
   }
 ]

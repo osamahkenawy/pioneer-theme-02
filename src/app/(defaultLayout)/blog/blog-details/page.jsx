@@ -6,7 +6,7 @@ const page = () => {
     return (
         <div>
              <BreadCumb
-                bgImg="/assets/img/page_heading_1.jpg"
+                bgImg="/assets/img/pioneer/page-banner.webp"
                 Title="Blog Details"
             ></BreadCumb>   
             <BlogDetails></BlogDetails>              

@@ -1,6 +1,6 @@
 [
   {
-    "img": "/assets/img/service_img_1.webp",
+    "img": "/assets/img/pioneer/tech-engine.webp",
     "icon": "/assets/img/icons/service_icon_1.svg",
     "title": "Brake Safe Inspection",
     "desc": "342 × 235 | If your car struggles to start the lights dim when idling or the battery over three years old it may be time",
@@ -8,7 +8,7 @@
     "btnLink": "/service/service-details"
   },
   {
-    "img": "/assets/img/service_img_2.webp",
+    "img": "/assets/img/pioneer/tech-diagnostics.webp",
     "icon": "/assets/img/icons/service_icon_2.svg",
     "title": "Engine Tune-Up Plus",
     "desc": "342 × 235 | Proper insulation and ventilation are key  also offer Ice Guard services to prevent ice buildup and damage If your check battery",
@@ -16,7 +16,7 @@
     "btnLink": "/service/service-details"
   },
   {
-    "img": "/assets/img/service_img_3.webp",
+    "img": "/assets/img/pioneer/tech-lift.webp",
     "icon": "/assets/img/icons/service_icon_3.svg",
     "title": "Battery Boost Check",
     "desc": "342 × 235 | If your check battery light comes on it's best to schedule a diagnostic service as soon as possible to identify address",
@@ -24,7 +24,7 @@
     "btnLink": "/service/service-details"
   },
   {
-    "img": "/assets/img/service_img_1.webp",
+    "img": "/assets/img/pioneer/tech-engine.webp",
     "icon": "/assets/img/icons/service_icon_6.svg",
     "title": "Brake Safe Inspection",
     "desc": "342 × 235 | If your car struggles to start the lights dim when idling or the battery over three years old it may be time",
@@ -32,7 +32,7 @@
     "btnLink": "/service/service-details"
   },
   {
-    "img": "/assets/img/service_img_2.webp",
+    "img": "/assets/img/pioneer/tech-diagnostics.webp",
     "icon": "/assets/img/icons/service_icon_4.svg",
     "title": "Engine Tune-Up Plus",
     "desc": "342 × 235 | Proper insulation and ventilation are key  also offer Ice Guard services to prevent ice buildup and damage If your check battery",
@@ -40,7 +40,7 @@
     "btnLink": "/service/service-details"
   },
   {
-    "img": "/assets/img/service_img_3.webp",
+    "img": "/assets/img/pioneer/tech-lift.webp",
     "icon": "/assets/img/icons/service_icon_5.svg",
     "title": "Battery Boost Check",
     "desc": "342 × 235 | If your check battery light comes on it's best to schedule a diagnostic service as soon as possible to identify address",

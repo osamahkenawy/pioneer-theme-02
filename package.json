@@ -12,19 +12,22 @@
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
     "html-react-parser": "^5.1.18",
-    "next": "15.0.3",
-    "react": "19.0.0-rc-66855b96-20241106",
+    "next": "15.5.29",
+    "react": "19.2.9",
     "react-bootstrap": "^2.10.5",
-    "react-dom": "19.0.0-rc-66855b96-20241106",
+    "react-dom": "19.2.9",
     "react-slick": "^0.30.2",
     "slick-carousel": "^1.8.1"
   },
   "overrides": {
     "react": "$react",
-    "react-dom": "$react-dom"
-  },  
+    "react-dom": "$react-dom",
+    "postcss": "^8.5.23",
+    "nanoid": "^3.3.18",
+    "source-map-js": "^1.2.2"
+  },
   "devDependencies": {
     "eslint": "^8",
-    "eslint-config-next": "15.0.3"
+    "eslint-config-next": "15.5.29"
   }
 }

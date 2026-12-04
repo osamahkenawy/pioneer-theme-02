@@ -1,4 +1,5 @@
 import Form3 from "../Form/Form3";
+import { HOURS, SOCIAL } from "@/app/Data/site";
 
 const Contact = () => {
     return (
@@ -39,8 +40,7 @@ const Contact = () => {
                     <i className="bi bi-clock-fill"></i></div>
                       <div className="cs_iconbox_info">
                         <h3 className="cs_fs_18 cs_semibold cs_mb_2">Working Time :</h3>
-                        <p className="mb-0">Sunday to Friday :</p>
-                        <p className="mb-0">10 Am - 05PM</p>
+                        {HOURS.map((h) => <p key={h.days} className="mb-0">{h.days}: {h.time}</p>)}
                       </div>
                   </div>
                 </div>
@@ -48,12 +48,11 @@ const Contact = () => {
               <div className="cs_height_44 cs_height_lg_30"></div>
               <div className="cs_social_desc">
                 <h3 className="cs_fs_24 cs_semibold cs_mb_10">Follow The Social Media:</h3>
-                <p className="cs_mb_22">Algae can quickly take over a Car Repair if not addressed promptly. Learn effective.</p>
+                <p className="cs_mb_22">Offers, car-care tips and news from our four branches.</p>
                 <div className="cs_social_btns cs_style_1">
-                  <a href="#" className="cs_center cs_accent_bg_light"><i className="bi bi-linkedin"></i></a>
-                  <a href="#" className="cs_center cs_accent_bg_light"><i className="bi bi-twitter"></i></a>
-                  <a href="#" className="cs_center cs_accent_bg_light"><i className="bi bi-youtube"></i></a>
-                  <a href="#" className="cs_center cs_accent_bg_light"><i className="bi bi-facebook"></i></a>
+                  {SOCIAL.map((x) => (
+                    <a key={x.label} href={x.href} target="_blank" rel="noopener noreferrer" aria-label={x.label} className="cs_center cs_accent_bg_light"><i className={`bi ${x.icon}`}></i></a>
+                  ))}
                 </div>
               </div>
             </div>

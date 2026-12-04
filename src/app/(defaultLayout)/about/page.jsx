@@ -1,44 +1,42 @@
 import About1 from '@/app/Components/About/About1';
-import Brand1 from '@/app/Components/Brand/Brand1';
 import BreadCumb from '@/app/Components/Common/BreadCumb';
 import Process2 from '@/app/Components/Process/Process2';
-import Team1 from '@/app/Components/Team/Team1';
 import Testimonial2 from '@/app/Components/Testimonial/Testimonial2';
 import React from 'react';
+
+export const metadata = { title: 'About us' };
 
 const page = () => {
     return (
         <div>
            <BreadCumb
-                bgImg="/assets/img/page_heading_1.jpg"
+                bgImg="/assets/img/pioneer/page-banner.webp"
                 Title="About Us"
             ></BreadCumb>  
             <About1
-                img1="/assets/img/about_img_1.webp"
-                img2="/assets/img/about_img_2.webp"
-                img3="/assets/img/about_img_3.webp"
-                expNumber="58"
+                img1="/assets/img/pioneer/reception-entrance.webp"
+                img2="/assets/img/pioneer/reception-desk.webp"
+                img3="/assets/img/pioneer/customer-lounge.webp"
+                expNumber="20+"
                 expYers="Years"
                 expTitle="Experience"
                 number="80077799"
-                subTitle="Our About"
-                Title="Speedy Repairs Quality Results"
-                Content="We are professional and committed to service is a statement that highlights the companys professionalism and dedication to providing"
+                subTitle="Who we are"
+                Title="Pioneer Car Service Center"
+                Content="Pioneer Car Service Center has served drivers and fleets in the UAE since 2004 as part of Mwasalat Holdings, with one goal: to raise the standard of vehicle maintenance."
                 feature1="Express Oil Change"
-                feature2="Quick Fix Tire Rotation"
+                feature2="Computerised Diagnostics"
                 listItem={[
-                    "Driving Quality, Ensuring Safety Every Car",
-                    "Comprehensive Diagnostic Check",
-                    "We Know Your Car Inside Out",
+                    "Make vehicle maintenance easier, faster and more durable",
+                    "Deliver optimal performance and longevity for every car",
+                    "No work starts before you approve the estimate",
                 ]}
                 avatar="/assets/img/avatar_1.png"
                 name="Ahmed Attia"
                 designation="General Manager"
             ></About1>
             <Testimonial2></Testimonial2>
-            <Brand1></Brand1>
             <Process2></Process2>
-            <Team1></Team1>                         
         </div>
     );
 };

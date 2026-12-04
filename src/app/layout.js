@@ -3,6 +3,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 import "slick-carousel/slick/slick.css";
 import "./assets/main.css";
+import "./Components/Booking/booking.css";
 
 const roboto = Roboto({
   subsets: ['latin'],
@@ -18,13 +19,13 @@ const archivo = Archivo({
 export const metadata = {
   title: {
     absolute: '',
-    default: 'Cripar - Car Repair Services NextJS Template',
-    template: '%s | Cripar - Car Repair Services NextJS Template',
+    default: 'Pioneer Car Service Center | Car Service and Repair in the UAE',
+    template: '%s | Pioneer Car Service Center',
   },
-  description: 'Cripar - Car Repair Services NextJS Template',
+  description: 'Book car servicing and repairs online at Pioneer Car Service Center in Abu Dhabi, Dubai, Sharjah and Al Ain.',
   openGraph: {
-    title: 'Cripar - Car Repair Services NextJS Template',
-    description: 'Cripar - Car Repair Services NextJS Template',
+    title: 'Pioneer Car Service Center',
+    description: 'Book car servicing and repairs online in Abu Dhabi, Dubai, Sharjah and Al Ain.',
     image: '/openGraphImage.jpg',
   },
 };
@@ -33,7 +34,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <meta name="author" content="Themeservices" />
+        <meta name="author" content="Pioneer Car Service Center" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body className={`${roboto.variable} ${archivo.variable}`}>

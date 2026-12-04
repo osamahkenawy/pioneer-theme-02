@@ -1,15 +1,17 @@
-import Blog1 from '@/app/Components/Blog/Blog1';
+import FeaturedArticles from '@/app/Components/Booking/FeaturedArticles';
 import BreadCumb from '@/app/Components/Common/BreadCumb';
 import React from 'react';
+
+export const metadata = { title: 'Car care tips' };
 
 const page = () => {
     return (
         <div>
              <BreadCumb
-                bgImg="/assets/img/page_heading_1.jpg"
+                bgImg="/assets/img/pioneer/page-banner.webp"
                 Title="Blog"
             ></BreadCumb>  
-            <Blog1></Blog1>             
+            <FeaturedArticles showAllLink={false} />             
         </div>
     );
 };

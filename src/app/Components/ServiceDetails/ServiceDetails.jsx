@@ -32,16 +32,16 @@ const ServiceDetails = () => {
           <div className="row cs_row_gap_30 cs_gap_y_60">
             <div className="col-xl-8 col-lg-7">
               <div className="cs_service_details">
-              <Image src="/assets/img/service_banner.jpg" alt="img" width={854} height={378}   />
+              <Image src="/assets/img/pioneer/workshop-floor.webp" alt="img" width={854} height={378}   />
                 <h2>We give the best Services</h2>
                 <p>For your car repair services business, there are several key details to consider, which can help define the services you offer, your target market, and how you want to present your brand. Here’s a breakdown encourage current customers to refer any friends by offering discounts on future services.</p>
                 <p>Encourage satisfied customers to leave positive reviews on platforms like Google and Yelp certified mechanics and kinds provide ongoing training to keep up with evolving car technologies.</p>
                 <div className="row">
                   <div className="col-md-6">
-                  <Image src="/assets/img/service_img_8.jpg" alt="img" width={415} height={198}   />
+                  <Image src="/assets/img/pioneer/tech-engine.webp" alt="img" width={415} height={198}   />
                   </div>
                   <div className="col-md-6">
-                  <Image src="/assets/img/service_img_9.jpg" alt="img" width={415} height={198}   />
+                  <Image src="/assets/img/pioneer/tech-diagnostics.webp" alt="img" width={415} height={198}   />
                   </div>
                 </div>
                 <p>Share repair tips, showcase completed projects, and engage with your audience on platforms like Facebook, Instagram an and YouTube flyers, billboards, or local radio to promote your services in the community Encourage current customers to refer friends by offering discounts on future services team up with local businesses such as car dealerships or insurance companies to generate referrals </p>
@@ -49,7 +49,7 @@ const ServiceDetails = () => {
                 <p>Invest in high-quality diagnostic tools, lifts, and other essential repair equipment certified mechanics and provide ongoing training to keep up with evolving car technologies.</p>
                 <div className="row">
                   <div className="col-xl-6">
-                  <Image src="/assets/img/service_img_10.jpg" alt="img" width={415} height={184}   />
+                  <Image src="/assets/img/pioneer/tech-lift.webp" alt="img" width={415} height={184}   />
                   </div>
                   <div className="col-xl-6">
                     <ul className="cs_list cs_style_1 cs_fs_18 cs_semibold cs_heading_font cs_mp_0">

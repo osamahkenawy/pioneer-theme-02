@@ -17,7 +17,7 @@ const Counter1 = () => {
         <div className="container">
           <div className="cs_counter_banner_wrapper position-relative">
             <div className="cs_counter_banner wow fadeInUp">
-            <Image src="/assets/img/counter_img_1.jpg" alt="img" width={673} height={278}   />
+            <Image src="/assets/img/pioneer/workshop-floor.webp" alt="img" width={673} height={278}   />
             </div>
           </div>
           <div className="cs_height_0 cs_height_lg_60"></div>

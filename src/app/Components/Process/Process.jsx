@@ -12,7 +12,7 @@ const Process = () => {
       }, []);
 
     return (
-    <section className="cs_bg_filed" data-background="/assets/img/process_bg_1.jpg">
+    <section className="cs_bg_filed" data-background="/assets/img/pioneer/workshop-floor.webp">
       <div className="cs_height_120 cs_height_lg_80"></div>
       <div className="container">
         <div className="cs_section_heading cs_style_1 cs_mb_47 text-center">

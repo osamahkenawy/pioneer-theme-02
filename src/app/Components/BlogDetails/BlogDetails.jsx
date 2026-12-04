@@ -9,7 +9,7 @@ const BlogDetails = () => {
           <div className="row cs_row_gap_30 cs_gap_y_60">
             <div className="col-xl-8 col-lg-7">
               <div className="cs_post_details">
-              <Image src="/assets/img/post_img_10.jpg" alt="img" width={854} height={378}   />
+              <Image src="/assets/img/pioneer/tech-diagnostics.webp" alt="img" width={854} height={378}   />
                 <div className="cs_post_meta_wrapper cs_mb_20">
                   <div className="cs_post_meta">
                     <span className="cs_accent_color"><i className="fa-regular fa-calendar-days"></i></span>
@@ -36,10 +36,10 @@ const BlogDetails = () => {
                 <p>We service all makes and models, including both domestic and foreign vehicles standard repairs can be completed any within a day, but it varies depending on the complexity.</p>
                 <div className="row">
                   <div className="col-md-6">
-                  <Image src="/assets/img/post_img_11.jpg" alt="img" width={415} height={244}   />
+                  <Image src="/assets/img/pioneer/tech-engine.webp" alt="img" width={415} height={244}   />
                   </div>
                   <div className="col-md-6">
-                  <Image src="/assets/img/post_img_12.jpg" alt="img" width={415} height={244}   />
+                  <Image src="/assets/img/pioneer/tech-lift.webp" alt="img" width={415} height={244}   />
                   </div>
                 </div>
                 <p>You can get an estimate by visiting our shop, calling us, or filling out the online form with details about your car’s issue we offer emergency repair services to get you back on the road as quickly as possible we offer a warranty on all parts and kind labor to ensure your peace of mind.</p>
@@ -174,7 +174,7 @@ const BlogDetails = () => {
                   <div className="cs_recent_post_wrapper">
                     <div className="cs_recent_post">
                       <Link href="/blog/blog-details" className="cs_recent_post_thumb">
-                      <Image src="/assets/img/recent_post_3.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/pioneer/tech-engine.webp" alt="img" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <p className="cs_recent_posted_by cs_fs_14">
@@ -186,7 +186,7 @@ const BlogDetails = () => {
                     </div>
                     <div className="cs_recent_post">
                       <Link href="/blog/blog-details" className="cs_recent_post_thumb">
-                      <Image src="/assets/img/recent_post_4.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/pioneer/tech-diagnostics.webp" alt="img" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <p className="cs_recent_posted_by cs_fs_14">
@@ -198,7 +198,7 @@ const BlogDetails = () => {
                     </div>
                     <div className="cs_recent_post">
                       <Link href="/blog/blog-details" className="cs_recent_post_thumb">
-                      <Image src="/assets/img/recent_post_5.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/pioneer/tech-lift.webp" alt="img" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <p className="cs_recent_posted_by cs_fs_14">
